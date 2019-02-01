@@ -16,14 +16,60 @@ Color sensing and color sorting is tedious task in many packaging industries. In
 2. [Fruit sorting machine](https://www.tradeindia.com/fp3065867/Automatic-Fruit-Vegetable-Sorting-Machines.html)((https://sc01.alicdn.com/kf/HTB1zq_8XXXXXXa9bVXXq6xXFXXXW/220851191/HTB1zq_8XXXXXXa9bVXXq6xXFXXXW.jpg))
 
 3. [Diy sorting machine](https://www.bing.com/videos/search?     q=diy+sorting+machine&&view=detail&mid=F6D39E344ED3DFB37959F6D39E344ED3DFB37959&&FORM=VRDGAR)
-4. [weight sorting machine] https://youtu.be/ptyqynRU1bQ
+ 4. [weight sorting machine] https://youtu.be/ptyqynRU1bQ
 
-5.[shape sorting machine] https://www.bing.com/videos/search?q=shape+sorting+machine&&view=detail&mid=FC22645C0506BE1B81CCFC22645C0506BE1B81CC&&FORM=VRDGAR
+   5.[shape sorting machine] https://www.bing.com/videos/search?q=shape+sorting+machine&&view=detail&mid=FC22645C0506BE1B81CCFC22645C0506BE1B81CC&&FORM=VRDGAR
+
+   6.[Color sorting machine]https://youtu.be/ceGlMV4sHnk
 
 ------------------------------------------------------------------------------------------------------
 # Disadvantages of existing machines
 The sorting machines which are built require lot of capital investment, which ultimately becomes unaffordable for new industrialists . These machines are excellent in performing difficult tasks in shorter span of time but the one operating these machines should perceive lot of training and expertise for proper handling. These machines lack object sensation program which makes it more reliable on the operator. These machines are heavy and not possible to carry from one place to another.
 -----------------------------------------------------------------------------------------------------
+	
+ 
+		
+		
+		
+		
+		
+		
+		
+
+
+		
+		
+		
+		
+
+		
+				
+		
+		
+		
+		
+		
+		
+		
+
+		
+		
+		
+		
+		
+		
+		
+		
+
+
+		
+		
+		
+		
+		
+		
+		
+		
 
 
 
