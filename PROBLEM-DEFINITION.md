@@ -8,25 +8,26 @@ Ms.Madhu.A
 ## Users
 CARGO WAREHOUSE FACILITY
 
-Sl.No | Questions 
------ |------
-1.| For what purpose machine will be used?
-2.| What other features do you expect from machine?
-3.| How much can it cost?
-4.| What should be the maximum weight machine should sort?
-5.| What should be the dimensions of machine?
-6.| What type of shape you want it to pick?
-7.| Which all colour do you want to sort?
-8.| Should the machine be wired or wireless?
-9.| If it is wireless,what should be the range of machine?
-10.| What shape and material can be the machine be made of ?
+Sl.No | Questions | Solutions|Category
+----- |-----------|----------|----------
+1.|How will be the sorting machine used?|In cargo warehouse|Objective
+2.| What other features do you expect from machine?|Keep a count of objects|Function
+3.| How much can it cost?|Below Rs.4000|Constraint
+4.| What should be the maximum weight machine should sort?|40-50 grams|constraint
+5.| What should be the dimensions of machine?|Height-20cm,Length-20cm,Width-15cm|Constraint
+6.| What type of shape you want it to pick?|cube,cuboid,Pyramidal|Objective
+7.| Which all colour do you want to sort?|Red,Blue,Green|Objective
+8.| Should the machine be wired or wireless?|Wireless|Function
+9.| If it is wireless,what should be the range of machine?|approx 2m|Function
+10.| Should it be controlled by app?|Yes|Function
+11.|
 ---------------------------------------------------------------------
 
 # INFORMATION FROM BRAIN STORMING
 
 Observation From Brain Storming|Requirements
 -------------------------------|------------
-Based on weights of the objects described by client| Machine should be capable of lifting objects weighing in the range of 10 to 20 grams
+Based on weights of the objects described by client| Machine should be capable of lifting objects weighing in the range of 40 to 50 grams
 Based on client's affordability|The cost of the machine shouldn't exceed Rs 4000
 Based on the shapes of objects described by the client|The machine should be capable of distinguishing between spherical and cuboidal objects
 Based on client's operating need|The range of operation should be atleast 2 meters
