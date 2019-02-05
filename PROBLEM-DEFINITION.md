@@ -20,7 +20,8 @@ Sl.No | Questions | Solutions|Category
 8.| Should the machine be wired or wireless?|Wireless|Function
 9.| If it is wireless,what should be the range of machine?|approx 2m|Function
 10.| Should it be controlled by app?|Yes|Function
-11.|
+11.|should it be portable ?|yes|Function
+12.|should the machine be user friendly|yes|Function
 ---------------------------------------------------------------------
 
 # INFORMATION FROM BRAIN STORMING
