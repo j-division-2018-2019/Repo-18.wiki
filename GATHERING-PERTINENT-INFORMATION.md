@@ -177,36 +177,68 @@ SL.no|Components or parts used|Price(in Rs)
 
 ## References
 
-1. Fig 1. (http://hackedgadgets.com/wp-content/uploads/2013/01/Skittles-Sorting-Machine-based-on-a-Basic-Stamp-2_2.jpg)
+1. Fig 1. 
+
+(http://hackedgadgets.com/wp-content/uploads/2013/01/Skittles-Sorting-Machine-based-on-a-Basic-Stamp-2_2.jpg)
+
 2. Fig 2. 
+
 (http://discuss.littlebits.cc/uploads/default/optimized/2X/7/7db784ededf5152b40a2dcfb2c5f557c8264e8c7_1_690x457.JPG)
+
 3. Fig 3.  
+
 https://sc01.alicdn.com/kf/HTB1zq_8XXXXXXa9bVXXq6xXFXXXW/220851191/HTB1zq_8XXXXXXa9bVXXq6xXFXXXW.jpg
+
 4. Fig.4.
+
 (http://5.imimg.com/data5/OG/SH/GLADMIN-2/coin-sorting-machine-500x500.jpg)
+
 5. Fig.5
+
 (https://5.imimg.com/data5/YJ/JG/MY-2642544/fruit-grading-machine-250x250.jpg)
+
 6.Fig 6.
+
 (https://i.ytimg.com/vi/fREXuu2Ur-s/maxresdefault.jpg)
+
 7.Fig 7.
+
 (https://i.ytimg.com/vi/ceGlMV4sHnk/maxresdefault.jpg)
+
 8.Fig. 8
+
 (http://www.geeetech.com/wiki/images/3/35/ArduinoMega2560_R3_Front.jpg)
+
 9.Fig. 9.
+
 (http://wiki.sunfounder.cc/images/b/bc/Color1.jpg)
+
 10.Fig. 10.
+
 https://robu.in/wp-content/uploads/2017/09/IMG_0521.jpg
+
 11.Fig. 11
+
 (https://4.imimg.com/data4/LW/QD/MY-125053/dc-motor-500x500.jpg)
+
 12.Fig. 12
+
 (https://cdn.sparkfun.com//assets/parts/1/1/0/6/7/13656-01.jpg)
+
 13.Fig. 13
+
 (https://estore.om/wp-content/uploads/2018/07/CN-IC-1603.jpg
+
 14.Fig. 14
+
 (http://www.nooraziz.com/wp-content/uploads/2016/11/L298N-H-Bridge-Motor-Driver-IC.jpg)
+
 15.Fig. 15
+
 (https://wiki.eprolabs.com/images/3/38/HC-05.jpg)
+
 16.Fig. 16
+
 (https://cdn.sparkfun.com//assets/parts/4/4/2/4/12766-01.jpg)
 
 
