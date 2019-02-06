@@ -98,6 +98,24 @@ A motor driver IC is an integrated circuit chip which is usually used to control
  
 ![Motor drive ic](http://www.nooraziz.com/wp-content/uploads/2016/11/L298N-H-Bridge-Motor-Driver-IC.jpg)
 
+7.
+ 
+### Bluetooth Module HC-05
+
+The Bluetooth module HC-05 is a MASTER/SLAVE module.By default the factory setting is SLAVE.The Role of the module (Master or Slave) can be configured only by AT COMMANDS.The slave modules cannot initiate a connection to another Bluetooth device, but can accept connections.Master module can initiate a connection to other devices.The user can use it simply for a serial port replacement to establish connection between MCU and GPS, PC to your embedded project, etc.
+
+![Bluetooth Module HC-05](https://wiki.eprolabs.com/images/3/38/HC-05.jpg)
+
+8. 
+### Voltage Regulator
+
+A voltage regulator is a system designed to automatically maintain a constant voltage level. A voltage regulator may use a simple feed-forward design or may include negative feedback. It may use an electromechanical mechanism, or electronic components. Depending on the design, it may be used to regulate one or more AC or DC voltages.
+
+Electronic voltage regulators are found in devices such as computer power supplies where they stabilize the DC voltages used by the processor and other elements. In automobile alternators and central power station generator plants, voltage regulators control the output of the plant. In an electric power distribution system, voltage regulators may be installed at a substation or along distribution lines so that all customers receive steady voltage independent of how much power is drawn from the line.
+
+![Voltage Regulator](https://cdn.sparkfun.com//assets/parts/4/4/2/4/12766-01.jpg)
+
+
 
 
 
