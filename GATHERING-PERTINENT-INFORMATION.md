@@ -40,6 +40,7 @@ Color sensing and color sorting is tedious task in many packaging industries. In
 probk
 ------------------------------------------------------------------------------------------------------
 # Disadvantages of existing machines
+
 The sorting machines which are built require lot of capital investment, which ultimately becomes unaffordable for new industrialists . These machines are excellent in performing difficult tasks in shorter span of time but the one operating these machines should perceive lot of training and expertise for proper handling. These machines lack object sensation program which makes it more reliable on the operator. These machines are heavy and not possible to carry from one place to another.
 -----------------------------------------------------------------------------------------------------
 ## Component and their mechanism.
@@ -51,6 +52,52 @@ The Arduino Mega 2560 is a microcontroller board based on the ATmega2560 (datash
 The Mega 2560 is an update to the Arduino Mega, which it replaces.
 
 ![Arduino Mega 2560](http://www.geeetech.com/wiki/images/3/35/ArduinoMega2560_R3_Front.jpg)
+
+2. 
+### Color sensor
+
+The Color Sensor is a complete color detector. It consists of a TAOS TCS3200 RGB sensor chip and 4 white LEDs. It can detect and measure a nearly limitless range of visible colors to a certain degree.
+The color of an object we can see in fact is the chromatic light the object reflects in the white light (sunlight) after it absorbs the rest ones. The white color is a mixture of various visible colors, which means it includes each colored light like red (R), yellow (Y), green (G), blue (B), and purple (P). Based on the theory of three primary colors, any color is made by mixing the three primary colors (red, green, and blue) in a certain proportion.
+
+![Color Sensor](http://wiki.sunfounder.cc/images/b/bc/Color1.jpg)
+
+3. 
+### Servo motor
+
+A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.[1] It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.
+Servomotors are not a specific class of motor although the term servomotor is often used to refer to a motor suitable for use in a closed-loop control system.
+Servomotors are used in applications such as robotics, CNC machinery or automated manufacturing.
+
+![Servo Motor](https://robu.in/wp-content/uploads/2017/09/IMG_0521.jpg)
+
+4. 
+### Dc  motor
+
+A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor.
+
+![DC Motor](https://4.imimg.com/data4/LW/QD/MY-125053/dc-motor-500x500.jpg)
+
+5. 
+### Stepper motor
+
+A stepper motor or step motor or stepping motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
+
+![Stepper Motor](https://cdn.sparkfun.com//assets/parts/1/1/0/6/7/13656-01.jpg)
+
+6. 
+### Ic socket
+
+An IC socket, or integrated circuit socket, is used in devices that contain an integrated circuit. An IC socket is used as a placeholder for IC chips and is used in order to allow safe removal and insertion of IC chips because IC chips may become damaged from heat due to soldering.
+
+![Ic Socket](https://estore.om/wp-content/uploads/2018/07/CN-IC-1603.jpg)
+
+7.
+### Motor drive ic
+
+A motor driver IC is an integrated circuit chip which is usually used to control motors in autonomous robots. Motor driver ICs act as an interface between microprocessors in robots and the motors in the robot. The most commonly used motor driver IC’s are from the L293 series such as L293D, L293NE, etc. These ICs are designed to control 2 DC motors simultaneously. L293D consist of two H-bridge. H-bridge is the simplest circuit for controlling a low current rated motor. For this tutorial we will be referring the motor driver IC as L293D only. L293D has 16 pins
+ 
+![Motor drive ic](http://www.nooraziz.com/wp-content/uploads/2016/11/L298N-H-Bridge-Motor-Driver-IC.jpg)
+
 
 
 
