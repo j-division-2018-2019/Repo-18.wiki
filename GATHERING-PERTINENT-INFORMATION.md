@@ -12,20 +12,45 @@ Color sensing and color sorting is tedious task in many packaging industries. In
 
 # Existing solutions
 
-1. [Magical marble sorting machine ](https://youtu.be/Su7XWpVl-pI)
-2. [Fruit sorting machine](https://www.tradeindia.com/fp3065867/Automatic-Fruit-Vegetable-Sorting-Machines.html)((https://sc01.alicdn.com/kf/HTB1zq_8XXXXXXa9bVXXq6xXFXXXW/220851191/HTB1zq_8XXXXXXa9bVXXq6xXFXXXW.jpg))
+1.
+![Magical marble sorting machine](http://discuss.littlebits.cc/uploads/default/optimized/2X/7/7db784ededf5152b40a2dcfb2c5f557c8264e8c7_1_690x457.JPG) 
 
-3. [Diy sorting machine](https://www.bing.com/videos/search?     q=diy+sorting+machine&&view=detail&mid=F6D39E344ED3DFB37959F6D39E344ED3DFB37959&&FORM=VRDGAR)
- 4. [weight sorting machine] https://youtu.be/ptyqynRU1bQ
 
-   5.[shape sorting machine] https://www.bing.com/videos/search?q=shape+sorting+machine&&view=detail&mid=FC22645C0506BE1B81CCFC22645C0506BE1B81CC&&FORM=VRDGAR
+[Magical marble sorting machine ](https://youtu.be/Su7XWpVl-pI)
 
-   6.[Color sorting machine]https://youtu.be/ceGlMV4sHnk
+2.
+![Fruit Sorting Machine](https://sc01.alicdn.com/kf/HTB1zq_8XXXXXXa9bVXXq6xXFXXXW/220851191/HTB1zq_8XXXXXXa9bVXXq6xXFXXXW.jpg) 
+
+
+
+3. 
+![Coin Sorting Machine](http://5.imimg.com/data5/OG/SH/GLADMIN-2/coin-sorting-machine-500x500.jpg)
+
+ 4. 
+![Weight sorting machine](https://5.imimg.com/data5/YJ/JG/MY-2642544/fruit-grading-machine-250x250.jpg)
+
+[weight sorting machine] https://youtu.be/ptyqynRU1bQ
+
+   5.
+![Shape Sorting Machine](https://i.ytimg.com/vi/fREXuu2Ur-s/maxresdefault.jpg)
+
+   6.
+![Colour Sorting Machine](https://i.ytimg.com/vi/ceGlMV4sHnk/maxresdefault.jpg)
+[Color sorting machine]https://youtu.be/ceGlMV4sHnk
 probk
 ------------------------------------------------------------------------------------------------------
 # Disadvantages of existing machines
 The sorting machines which are built require lot of capital investment, which ultimately becomes unaffordable for new industrialists . These machines are excellent in performing difficult tasks in shorter span of time but the one operating these machines should perceive lot of training and expertise for proper handling. These machines lack object sensation program which makes it more reliable on the operator. These machines are heavy and not possible to carry from one place to another.
 -----------------------------------------------------------------------------------------------------
+## Component and their mechanism.
+
+1.
+###  Arduino Mega 2560
+
+The Arduino Mega 2560 is a microcontroller board based on the ATmega2560 (datasheet). It has 54 digital input/output pins (of which 14 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button. It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started. The Mega is compatible with most shields designed for the Arduino Duemilanove or Diecimila.
+The Mega 2560 is an update to the Arduino Mega, which it replaces.
+
+![Arduino Mega 2560](http://www.geeetech.com/wiki/images/3/35/ArduinoMega2560_R3_Front.jpg)
 
 
 
