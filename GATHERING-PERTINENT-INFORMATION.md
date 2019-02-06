@@ -23,6 +23,8 @@ Color sensing and color sorting is tedious task in many packaging industries. In
 
 [Magical marble sorting machine ](https://youtu.be/Su7XWpVl-pI)
 
+                               Video 1
+
 2.
 ![Fruit Sorting Machine](https://sc01.alicdn.com/kf/HTB1zq_8XXXXXXa9bVXXq6xXFXXXW/220851191/HTB1zq_8XXXXXXa9bVXXq6xXFXXXW.jpg) 
 
@@ -42,6 +44,8 @@ Color sensing and color sorting is tedious task in many packaging industries. In
 
 [weight sorting machine] https://youtu.be/ptyqynRU1bQ
 
+                  Video 2
+
    5.
 ![Shape Sorting Machine](https://i.ytimg.com/vi/fREXuu2Ur-s/maxresdefault.jpg)
 
@@ -53,6 +57,8 @@ Color sensing and color sorting is tedious task in many packaging industries. In
                                              Fig.7
 [Color sorting machine]https://youtu.be/ceGlMV4sHnk
 probk
+
+                  Video 3
 ------------------------------------------------------------------------------------------------------
 # Disadvantages of existing machines
 
@@ -241,7 +247,10 @@ https://robu.in/wp-content/uploads/2017/09/IMG_0521.jpg
 
 (https://cdn.sparkfun.com//assets/parts/4/4/2/4/12766-01.jpg)
 
+17.Video 1.
 
+18.Video 2.
+19.Video 3.
 
  
 
