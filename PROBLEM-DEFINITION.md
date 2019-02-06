@@ -13,18 +13,13 @@ Sl.No | Questions | Solutions|Category
 1.|How will be the sorting machine used?|In cargo warehouse|Objective
 2.| What type of shape you want it to pick?|cube,cuboid,Pyramidal|Objective
 3.| Which all colour do you want to sort?|Red,Blue,Green|Objective
-4.|What should be the deadline for making this machine?|3 months|Objective
+4.|What should be the deadline for making this machine?|3 months|Constraint
 5.| How much can it cost?|Below Rs.4000|Constraint
 6.| What should be the maximum weight machine should sort?|40-50 grams|constraint
 7.| What should be the dimensions of machine?|Height-20cm,Length-20cm,Width-15cm|Constraint
 8.| What other features do you expect from machine?|Keep a count of objects|Function
-9.| Should the machine be wired or wireless?|Wireless|Function
-10.| If it is wireless,what should be the range of machine?|approx 2m|Function
-11.| Should it be controlled by app?|Yes|Function
-12.|should it be portable ?|yes|Function
-13.|what should be the rate of sorting|12 pieces per minute|Function.
-14.|Should the machine communicate with user|yes|function.
-15.|By what means it should communicate|Through AI or through notifications on app|Function.
+9.| Should the machine be controlled by app or switch?|app|Function
+10.| If it is wireless,what should be the range of machine?|approx 2m|Constraint
 ---------------------------------------------------------------------
 
 # INFORMATION FROM BRAIN STORMING
