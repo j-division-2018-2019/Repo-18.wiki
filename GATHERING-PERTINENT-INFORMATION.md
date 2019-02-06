@@ -64,7 +64,7 @@ The color of an object we can see in fact is the chromatic light the object refl
 3. 
 ### Servo motor
 
-A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.[1] It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.
+A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration. It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.
 Servomotors are not a specific class of motor although the term servomotor is often used to refer to a motor suitable for use in a closed-loop control system.
 Servomotors are used in applications such as robotics, CNC machinery or automated manufacturing.
 
@@ -98,15 +98,15 @@ A motor driver IC is an integrated circuit chip which is usually used to control
  
 ![Motor drive ic](http://www.nooraziz.com/wp-content/uploads/2016/11/L298N-H-Bridge-Motor-Driver-IC.jpg)
 
-7.
- 
+8.
+
 ### Bluetooth Module HC-05
 
 The Bluetooth module HC-05 is a MASTER/SLAVE module.By default the factory setting is SLAVE.The Role of the module (Master or Slave) can be configured only by AT COMMANDS.The slave modules cannot initiate a connection to another Bluetooth device, but can accept connections.Master module can initiate a connection to other devices.The user can use it simply for a serial port replacement to establish connection between MCU and GPS, PC to your embedded project, etc.
 
 ![Bluetooth Module HC-05](https://wiki.eprolabs.com/images/3/38/HC-05.jpg)
 
-8. 
+9. 
 ### Voltage Regulator
 
 A voltage regulator is a system designed to automatically maintain a constant voltage level. A voltage regulator may use a simple feed-forward design or may include negative feedback. It may use an electromechanical mechanism, or electronic components. Depending on the design, it may be used to regulate one or more AC or DC voltages.
@@ -114,6 +114,24 @@ A voltage regulator is a system designed to automatically maintain a constant vo
 Electronic voltage regulators are found in devices such as computer power supplies where they stabilize the DC voltages used by the processor and other elements. In automobile alternators and central power station generator plants, voltage regulators control the output of the plant. In an electric power distribution system, voltage regulators may be installed at a substation or along distribution lines so that all customers receive steady voltage independent of how much power is drawn from the line.
 
 ![Voltage Regulator](https://cdn.sparkfun.com//assets/parts/4/4/2/4/12766-01.jpg)
+
+## Parts used as an electronics components
+
+SL.no|Components or parts used|Mechanism/Working principle identified
+-----|------------------------|--------------------------------------
+1.|Arduino Mega 2560|It helps in storing of commands/data for execution.
+2.|DC Motor|It revolves and helps in movement.
+3.|Motor drive|It helps in controlling the movement.
+4.|Bluetooth modoule|Helps in transfer of controls through bluetooth modoule.
+5.|Stepper Motor|The speed of the motor is controlled by the frequency of the pulses. 
+6.|Voltage Regulator|A voltage regulator is used to regulate voltage level.
+7.|Color Sensor|The Color Sensor is a complete color detector.
+8.|Ic Socket|An IC socket, or integrated circuit socket, is used in devices that contain an integrated circuit.
+9.|Servo Motor|A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.
+
+
+
+ 
 
 
 
