@@ -10,17 +10,17 @@ CARGO WAREHOUSE FACILITY
 
 Sl.No | Questions | Solutions|Category
 ----- |-----------|----------|----------
-1.|How will the sorting machine be used?|In cargo warehouse|Objective
+1.|where will the sorting machine be used?|In cargo warehouse|Objective
 2.| What are the different types of shapes of object to be sorted?|cube,cuboid,Pyramidal|Objective
 3.| What are the different colours to be sorted?|Red,Blue,Green|Objective
-4.|What should be the deadline for making this machine?|3 months|Constraint
-5.| what should be the approximate cost of the sorting machine?|Below Rs.4000|Constraint
-6.| What should be the maximum weight of the object should the machine be able to sort?|40-50 grams|Constraint
-7.| should the machine be portable?|yes|Constraint
-8.| What should be the dimensions of the machine?|Height-20cm,Length-20cm,Width-15cm|Constraint
-9.| What are the different features do you expect from the machine?|Keep a count of objects and display it on led screen |Function
-10.| Should the machine be automatic or manual?|automatic|Function
-
+4.|What do you prefer between the machine being good looking and it being rugged?|Both|objective
+5.|What should be the deadline for making this machine?|3 months|Constraint
+6.| what should be the approximate cost of the sorting machine?|Below Rs.4000|Constraint
+7.| What should be the maximum weight of the object should the machine be able to sort?|40-50 grams|Constraint
+8.| should the machine be portable?|yes|Constraint
+9.| What should be the dimensions of the machine?|Height-20cm,Length-20cm,Width-15cm|Constraint
+10.| What are the different features do you expect from the machine?|Keep a count of objects and display it on led screen |Function
+11.| Should the machine be automatic or semiautomatic?|automatic|Function
 ---------------------------------------------------------------------
 
 # CLIENT'S OBJECTIVE
@@ -35,18 +35,18 @@ Sl.No.|Objective
 
 # Priority comparision chart(PCC)
 
-  objective |safety|time factor| accuracy|portability|Score
+  objective |rugged|apperance| |portability|Score
  ----------|-----------|------|-------|--------|-----
-  Safety|x|1|1|1|3
-  Time factor|0|x|0|1|1
+  rugged|x|1|1|1|3
+  appearance|0|x|0|1|1
   Accuracy|0|1|x|1|2
   Portabilty|0|0|0|x|0
 ___________________________________________________________
 
 # LIST OF OBJECTIVE BASED ON PRIORITY
-* Safety
+* Rugged
 * Accuracy
-* Time factor
+* appearance
 * Portability
 
 
