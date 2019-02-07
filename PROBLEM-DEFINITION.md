@@ -35,7 +35,7 @@ Sl.No.|Objective
 
 # Priority comparision chart(PCC)
 
-  objective |rugged|apperance| |portability|Score
+  objective |rugged|apperance|accuracy|portability|Score
  ----------|-----------|------|-------|--------|-----
   rugged|x|1|1|1|3
   appearance|0|x|0|1|1
