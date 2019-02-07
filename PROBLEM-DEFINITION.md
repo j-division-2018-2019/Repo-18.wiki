@@ -64,8 +64,7 @@ Design a Sorting machine which is to be placed in cargo warehouse facility.It sh
 # FUNCTION
 
 1)Sort and place the object based on shape.
-2)Portablity.
-3)Sense based on shape/colour and segregate.
+2)Sense based on shape/colour and segregate.
 
 # VERSION 1.3 Problem definition(including objectives constraints and functions) 
 
