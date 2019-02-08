@@ -74,7 +74,6 @@ Design a Sorting machine which is to be placed in cargo warehouse facility.It sh
 2)Sense based on shape/colour and segregate.
 3)Machine should keep the count of the object.
 4)Machine should display total number of different item sorted.
-5)Machine should be automatic(means color and shape to be sorted at a time).
 
 # VERSION 1.3 Problem definition(including objectives constraints and functions) 
 
