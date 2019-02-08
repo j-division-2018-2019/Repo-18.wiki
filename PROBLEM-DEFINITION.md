@@ -1,4 +1,4 @@
-# Sorting Machine
+# Need statement: Sorting Machine
 ## Designers
 Nikhil,Moin,Koustav,Kartik
 
