@@ -40,7 +40,7 @@ Sl.No.|Objective
 2.|The machine should be rugged.
 3.|The machine should be portable.
 4.|The machine should be Accurate.
-5.|The items should be passed thro
+5.|The machine should be hygienic.
 
 
 # Priority comparision chart(PCC)
