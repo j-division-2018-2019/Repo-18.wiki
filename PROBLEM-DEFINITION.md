@@ -37,22 +37,25 @@ Based on market survey,there is a need of lightweight machines|The machine shoul
 Sl.No.|Objective
 ------|---------
 1.|The machine should be good looking 
-4.|The machine should be rugged.
-2.|The machine should be portable.
-3.|The machine should be Accurate.
+2.|The machine should be rugged.
+3.|The machine should be portable.
+4.|The machine should be Accurate.
+5.|The items should be passed thro
 
 
 # Priority comparision chart(PCC)
 
-  objective |rugged|apperance|accuracy|portability|Score
- ----------|-----------|------|-------|--------|-----
-  Rugged|x|1|1|1|3
-  Appearance|0|x|0|1|1
-  Accuracy|0|1|x|1|2
-  Portabilty|0|0|0|x|0
+  objective |rugged|apperance|accuracy|portability|Hygienic|Score
+ ----------|-----------|------|-------|--------|-----|-----
+  Rugged|x|1|1|1|0|3
+  Appearance|0|x|0|1|0|1
+  Accuracy|0|1|x|1|0|2
+  Portabilty|0|0|0|x|0|0
+  Hygienic|1|1|1|1|x|4
 ___________________________________________________________
 
 # LIST OF OBJECTIVE BASED ON PRIORITY
+* Hygienic
 * Rugged
 * Accuracy
 * Appearance
@@ -60,7 +63,9 @@ ___________________________________________________________
 
 
 # VERSION 1.1 Problem Definition(including objectives)
-Design a Sorting machine which is to be placed in cargo warehouse facility.It should be portable and user friendly.
+Design a Sorting machine which is to be placed in candy factory.It should be portable.It should be rugged in nature.
+It should be good looking and hygienic.
+
 # CONSTRAINTS
 * 1)Height-20cm,Length-20cm,Width-15cm.
 * 2)Weight of the machine not more than 3kg.
@@ -77,10 +82,11 @@ Design a Sorting machine which is to be placed in cargo warehouse facility.It sh
 2. Sense based on shape/colour and segregate.
 3. Machine will keep the count of the object.
 4. Machine will display total number of different item sorted.
+5. It will store in hygienic containers. 
 
 # VERSION 1.3 Problem definition(including objectives constraints and functions) 
 
-Design a Sorting machine which is to be placed in cargo warehouse facility.It should be Portable,Wireless and safe to use .The machine's cost should be within the range of Rs 4000 to Rs 6000 and should be lightweight(3 kg) according to market need.It must be capable of sorting on  basis shapes and colours.The machine should be able to lift weight of range 10 to 20 gm. The dimension of machine should be constrained to 25cm/20cm/15cm.it will keep a count on number of obejcts sorted and display it on led screen.
+Design a Sorting machine which is to be placed in cargo warehouse facility.It should be Portable,Wireless and safe to use .The machine's cost should be within the range of Rs 4000 to Rs 6000 and should be lightweight(3 kg) according to market need.It must be capable of sorting on  basis shapes and colours.The machine should be able to lift weight of range 10 to 20 gm. The dimension of machine should be constrained to 25cm/20cm/15cm. It will keep count on number of objects sorted, and display it on led screen.It will store in hygienic containers.
 
 
 
