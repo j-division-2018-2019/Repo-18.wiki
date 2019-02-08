@@ -22,14 +22,6 @@ Sl.No | Questions | Solutions|Category
 10.| What are the different features do you expect from the machine?|Keep a count of objects and display it on led screen |Function
 11.| Should the machine be automatic or semiautomatic?|automatic|Feature
 ---------------------------------------------------------------------
-# INFORMATION FROM BRAIN STORMING
- Observation From Brain Storming|
- -------------------------------|
-1.Based on weight lifting capability of other machines in market|
-2.Based on cost of competitive product in market|
-3.Based on market's need,machine which can sort more shapes than existing machines|
-4.Based on market's need,the machine should be of longer range  |
-5.Based on market survey,there is a need of lightweight machines|
 # CLIENT'S OBJECTIVE
 
 Sl.No.|Objective
