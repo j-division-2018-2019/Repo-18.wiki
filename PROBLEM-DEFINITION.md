@@ -6,7 +6,7 @@ Nikhil,Moin,Koustav,Kartik
 Ms.Madhu.A
 
 ## Users
-Candy Factory
+Factory
 
 Sl.No | Questions | Solutions|Category
 ----- |-----------|----------|----------
