@@ -72,10 +72,10 @@ Design a Sorting machine which is to be placed in cargo warehouse facility.It sh
 
 # FUNCTION
 
-1)Sort and place the object based on shape.
-2)Sense based on shape/colour and segregate.
-3)Machine should keep the count of the object.
-4)Machine should display total number of different item sorted.
+1. Sort and place the object based on shape.
+2. Sense based on shape/colour and segregate.
+3. Machine should keep the count of the object.
+4. Machine should display total number of different item sorted.
 
 # VERSION 1.3 Problem definition(including objectives constraints and functions) 
 
