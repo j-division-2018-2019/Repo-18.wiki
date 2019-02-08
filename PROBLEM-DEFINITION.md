@@ -36,7 +36,8 @@ Based on market survey,there is a need of lightweight machines|The machine shoul
 
 Sl.No.|Objective
 ------|---------
-1.|The machine should be good looking and rugged.
+1.|The machine should be good looking 
+4.|The machine should be rugged.
 2.|The machine should be portable.
 3.|The machine should be Accurate.
 
