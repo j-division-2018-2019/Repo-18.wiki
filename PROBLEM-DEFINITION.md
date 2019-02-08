@@ -75,12 +75,12 @@ Design a Sorting machine which is to be placed in cargo warehouse facility.It sh
 
 1. Sort and place the object based on shape.
 2. Sense based on shape/colour and segregate.
-3. Machine should keep the count of the object.
-4. Machine should display total number of different item sorted.
+3. Machine will keep the count of the object.
+4. Machine will display total number of different item sorted.
 
 # VERSION 1.3 Problem definition(including objectives constraints and functions) 
 
-Design a Sorting machine which is to be placed in cargo warehouse facility.It should be Portable,Wireless and safe to use .The machine's cost should be within the range of Rs 4000 to Rs 6000 and should be lightweight(3 kg) according to market need.It must be capable of sorting on  basis shapes and colours.The machine should be able to lift weight of range 10 to 20 gm. The dimension of machine should be constrained to 25cm/20cm/15cm.it should keep a count on number of obejcts sorted and display it on led screen.
+Design a Sorting machine which is to be placed in cargo warehouse facility.It should be Portable,Wireless and safe to use .The machine's cost should be within the range of Rs 4000 to Rs 6000 and should be lightweight(3 kg) according to market need.It must be capable of sorting on  basis shapes and colours.The machine should be able to lift weight of range 10 to 20 gm. The dimension of machine should be constrained to 25cm/20cm/15cm.it will keep a count on number of obejcts sorted and display it on led screen.
 
 
 
