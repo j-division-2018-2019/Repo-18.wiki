@@ -6,11 +6,11 @@ Nikhil,Moin,Koustav,Kartik
 Ms.Madhu.A
 
 ## Users
-CARGO WAREHOUSE FACILITY
+Candy Factory
 
 Sl.No | Questions | Solutions|Category
 ----- |-----------|----------|----------
-1.|where will the sorting machine be used?|In cargo warehouse|Objective
+1.|where will the sorting machine be used?|In Candy Factory|Objective
 2.| What are the different types of shapes of object to be sorted?|cube,cuboid,Pyramidal|Objective
 3.| What are the different colours to be sorted?|Red,Blue,Green|Objective
 4.|What do you prefer between the machine being good looking and it being rugged?|Both|objective
