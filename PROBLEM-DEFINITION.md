@@ -20,7 +20,7 @@ Sl.No | Questions | Solutions|Category
 8.| What should be the maximum weight of the object should the machine be able to sort?|40-50 grams|Constraint
 9.| What should be the dimensions of the machine?|Height-20cm,Length-20cm,Width-15cm|Constraint
 10.| What are the different features do you expect from the machine?|Keep a count of objects and display it on led screen |Function
-11.| Should the machine be automatic or semiautomatic?|automatic|Feature
+11.| Should the machine be automatic or manual?|automatic|Feature
 ---------------------------------------------------------------------
 # INFORMATION FROM BRAIN STORMING
 
