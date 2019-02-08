@@ -28,7 +28,7 @@ Observation From Brain Storming|Requirements
 -------------------------------|------------
 Based on weight lifting capability of other machines in market |  This Machine should be capable of lifting objects weighing in the range of 40 to 50 grams
 Based on cost of competitive product in market|The cost of the machine should lie within the range of  Rs4000 and Rs5000
-Based on market's need,machine which can sort more shapes than existing machines  |The machine should be capable of distinguishing between spherical and cuboidal objects
+Based on market's need,machine which can sort more shapes than existing machines  |The machine should be capable of distinguishing between cube,cylindrical and spherical objects
 Based on market's need,the machine should be of longer range  |The range of operation should be atleast 2 meters
 Based on market survey,there is a need of lightweight machines|The machine shouldn't weigh more than 2kg
 
