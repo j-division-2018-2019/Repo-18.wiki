@@ -36,10 +36,10 @@ Based on market survey,there is a need of lightweight machines|The machine shoul
 
 Sl.No.|Objective
 ------|---------
-1.|The machine should be wireless and should be operated using mobile
-2.|The machine should sort based on colours(red,blue,green).
-3.|The machine should be safe.
-4.|The machine should be made within deadline.
+1.|The machine should be good looking and rugged.
+2.|The machine should be portable.
+3.|The machine should be Accurate.
+
 
 # Priority comparision chart(PCC)
 
