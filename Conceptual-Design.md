@@ -48,7 +48,7 @@ Function|Mean 1|Mean 2|Mean 3
 Activation|Bluetooth|WiFi|Wired/Switch
 Base Movement|Conveyor Belt|Sliding|Robot car
 Sorting |TCS3200 Color sensor|TCS3400 Color sensor|TCS34715 Color sensor
-Display|Mobile screen|System screen|.
+Display|Mobile screen|System screen|Vaccum fluorescent display
 
 
 
