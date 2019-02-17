@@ -34,6 +34,13 @@ User action|System behaviour
 Switch off|.
 .|Recieve the command
 .|stop the process
+## BLACK BOX REPRESENTATION
+ 
+![screenshot 17](https://user-images.githubusercontent.com/47085215/52911815-172db000-32cf-11e9-90bc-68eec3ffddc3.png)
+
+
+
+
 
 
 # MORPHOLOGICAL CHART
