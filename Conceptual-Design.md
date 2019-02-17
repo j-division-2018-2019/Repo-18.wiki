@@ -7,7 +7,7 @@
  .|System activation 
  .|Notification
 
-## Function 2.-Taking the candy for sensing 
+## Function 2.-Taking the candy for sensing/Base movement 
 
 User action|System behaviour
 -----------|-----------------
@@ -22,8 +22,8 @@ User action|System behaviour
 -----------|-----------------
 .|Sense the colour of candy
 .|start the secondary conveyor belt  
-.|Move to Secondary  belt according to colour
-.|Store the candy in its hygienic container
+.|Move to Secondary  belt according to colour to the respective bin
+.|Store the candy in its hygienic bin
 
 ## Function 4.-Display
 
@@ -34,6 +34,18 @@ User action|System behaviour
 Switch off|.
 .|Recieve the command
 .|stop the process
+
+
+# MORPHOLOGICAL CHART
+
+Function|Mean 1|Mean 2|Mean 3
+--------|------|------|------
+Activation|Bluetooth|WiFi|Wired/Switch
+Base Movement|Conveyor Belt|Sliding|Robot car
+Sorting |IR|.|
+Display|Mobile screen|System screen|.
+
+
 
 
 
