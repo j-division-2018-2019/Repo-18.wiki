@@ -39,7 +39,7 @@ Switch off|.
 ![screenshot 17](https://user-images.githubusercontent.com/47085215/52911815-172db000-32cf-11e9-90bc-68eec3ffddc3.png)
 
 ## GLASS BOX REPRESENTATION
-![screenshot 3](https://user-images.githubusercontent.com/47107871/52911745-3710a400-32ce-11e9-8129-0094287c6475.png)
+![capture2](https://user-images.githubusercontent.com/47107871/52958165-84b60b00-33b9-11e9-8045-f1387b44616f.PNG)
 
 # MORPHOLOGICAL CHART
 
