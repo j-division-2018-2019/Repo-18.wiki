@@ -45,12 +45,39 @@ Switch off|.
 
 Function|Mean 1|Mean 2|Mean 3
 --------|------|------|------
-Activation|Bluetooth|WiFi|Wired/Switch
-Base Movement|Conveyor Belt|Sliding|Robotic arm
-Sorting |TCS3200 Color sensor|TCS3400 Color sensor|TCS34715 Color sensor
+Activation|Bluetooth/Remote|WiFi|Wired/Switch
+Base Movement|Conveyor Belt|Sliding/Roatating Base|Robotic arm
+Sorting |TCS3200 Color sensor|TCS3400 Color sensor|TCS34715/25 Color sensor
 Display|Mobile screen|System screen|Vaccum fluorescent display
 
 
+# CONCEPT DESIGN 1
+Design consists of the following features:-
+1.Actuation process can be achieved by using switch.
+2.movement is based on sliding mechanism.
+3.Sensing using TCS3200 color sensor.
+4.Display the count mobile screen used.
+
+
+# CONCEPT DESIGN 2
+Design consists of the following features:-
+1.Actuation process can be achieved by using Bluetooth.
+2.Base movement is on Rotating base mechanism.
+3.Sensing using TCS3400 Color sensor.
+
+# CONCEPT DESIGN 3
+Design consists of the following features:-
+1.Actuation process can be achieved by using wifi.
+2.Conveyer mechanism.
+3.Sensing using TCS34715 Color sensor.
+4.Display the count Vaccum fluorescent screen.
+
+# CONCEPT DESIGN 4
+Design consists of the following features:-
+1.Actuation process can be achieved by using Remote.
+2.Rotating of Arm and base movement mechanism.
+3.Sensing using TCS34725 Color sensor.
+4.Display the count Vaccum fluorescent screen.
 
 
 
