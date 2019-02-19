@@ -25,7 +25,7 @@ User action|System behaviour
 .|Move to Secondary  belt according to colour to the respective bin
 .|Store the candy in its hygienic bin
 
-## Function 4.-Display
+## Function 4.-Display/Deactivation
 
 User action|System behaviour
 -----------|-----------------
