@@ -41,6 +41,10 @@ Switch off|.
 ## GLASS BOX REPRESENTATION
 ![capture2](https://user-images.githubusercontent.com/47107871/52958165-84b60b00-33b9-11e9-8045-f1387b44616f.PNG)
 
+## FUNCTION TREE
+![capture2](https://user-images.githubusercontent.com/47111023/52988214-57eb0d80-3424-11e9-9dac-19aff4d68ae6.PNG)
+
+
 # MORPHOLOGICAL CHART
 
 Function|Mean 1|Mean 2|Mean 3
