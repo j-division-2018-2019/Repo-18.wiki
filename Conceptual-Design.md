@@ -76,22 +76,7 @@ Design consists of the following features:-
 
 ![img-20190219-wa0001](https://user-images.githubusercontent.com/47107871/52986609-1fe0cc00-341e-11e9-95df-7ae68e9c4071.jpg)
 
-
 # CONCEPT DESIGN 3
-Design consists of the following features:-
-
-1.Actuation process can be achieved by using wifi.
-
-2.Conveyer mechanism.
-
-3.Sensing using TCS34715 Color sensor.
-
-4.Display the count Vaccum fluorescent screen.
-
-![img-20190219-wa0002](https://user-images.githubusercontent.com/47107871/52986610-2111f900-341e-11e9-97bd-bacfc1febf0c.jpg)
-
-
-# CONCEPT DESIGN 4
 Design consists of the following features:-
 
 1.Actuation process can be achieved by using Remote.
