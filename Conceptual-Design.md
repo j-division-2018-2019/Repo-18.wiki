@@ -53,7 +53,7 @@ Activation|Bluetooth/Remote|WiFi|Wired/Switch
 Base Movement|Conveyor Belt|Sliding/Roatating Base|Robotic arm
 Sorting |TCS3200 Color sensor|TCS3400 Color sensor|TCS34715/25 Color sensor
 Display|Mobile screen|System screen|Vaccum fluorescent display
-
+Actuators|Servo toy motor|Stepper motor|Dc motor|
 
 # CONCEPT DESIGN 1
 Design consists of the following features:-
@@ -65,6 +65,8 @@ Design consists of the following features:-
 3.Sensing using TCS3200 color sensor.
 
 4.Display the count mobile screen used.
+
+5.Servo toy motor is used .
 
 ![img_20190219_075702__01](https://user-images.githubusercontent.com/47107871/52986588-0d669280-341e-11e9-9300-cab35021b8be.jpg)
 
@@ -78,6 +80,8 @@ Design consists of the following features:-
 
 3.Sensing using TCS3400 Color sensor.
 
+4.Stepper motor is used.
+
 ![img-20190219-wa0001](https://user-images.githubusercontent.com/47107871/52986609-1fe0cc00-341e-11e9-95df-7ae68e9c4071.jpg)
 
 # CONCEPT DESIGN 3
@@ -90,6 +94,8 @@ Design consists of the following features:-
 3.Sensing using TCS34725 Color sensor.
 
 4.Display the count Vaccum fluorescent screen.
+
+5.Dc motor is used in gear mechanism.
 
 ![img_20190219_080000__01](https://user-images.githubusercontent.com/47107871/52986595-16effa80-341e-11e9-899f-4cdb6e1a5745.jpg)
 
