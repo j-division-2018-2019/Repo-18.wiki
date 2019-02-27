@@ -57,16 +57,16 @@ Design table|Objective|Score given|Justification
 
 ### Glass box
 
-![capture25](https://user-images.githubusercontent.com/47107871/53484566-20c2cf00-3aaa-11e9-8b30-a57418266546.PNG)
+![capture5](https://user-images.githubusercontent.com/47107871/53477738-5ca26800-3a9b-11e9-8c30-544e0c043d17.PNG)
 
 
 ### Identified sub systems list 
-sl.no|sub system name|
------|---------------|
-1|Activation|
-2|Sorting and storing|
-3|Taking candies for Sensing|
-4|Deactivation|
+sl.no|sub system name
+-----|---------------
+1|Activation/input
+2|Taking candies for Sensing/Sorting
+3|storing
+4|Deactivation
 
 
 ### Interaction details
@@ -84,33 +84,42 @@ constraints that must be maintained between the sub systems.
 
    .      |Sub system 2| Sub system 3|Sub system 4|
 ----------|------------|-------------|------------|
-Energy interaction| ||||
-Data interaction| ||||            
-Material interaction| ||||            
-Spatial interaction| ||||     
+Energy interaction|1 |0|0
+Data interaction|1 |0|0          
+Material interaction|1 |0|0            
+Spatial interaction| 1|0|0  
+
+Explanation-The purpose of the subsystem one is to activate the machine and input of object and after that taking for sensing to subsystem 2,Thus there is material,energy,data and spatial interaction between subsystem 1 and 2.
+   
 ## Sub system 2
 
    .      |Sub system 1| Sub system 3|Sub system 4|
 ----------|------------|-------------|------------|
-Energy interaction| ||||
-Data interaction| ||||            
-Material interaction| ||||            
-Spatial interaction| ||||  
+Energy interaction| 1|1|0
+Data interaction| 1|0|0          
+Material interaction| 1|1|0            
+Spatial interaction| 1|1|0  
 
+Explanation--After sensing the object for subsystem 2 will be passed to subsystem 3 for storing , thus there will be a energy and material interaction between subsystem 2 and 3.
 ## Sub system 3
 
    .      |Sub system 1| Sub system 2|Sub system 4|
 ----------|------------|-------------|------------|
-Energy interaction| ||||
-Data interaction| ||||            
-Material interaction| ||||            
-Spatial interaction| ||||  
+Energy interaction| 0|1|1
+Data interaction| 0|0|1            
+Material interaction|0|1|0            
+Spatial interaction| 0|1|0
+
+Explanation--Subsystem 3 include storing of the sensed object to its respective compartment,Thus there is a energy interaction between subsystem 2 and 4 and material/Spatial interaction between subsystem 3 and 2.
+  
 
 ## Sub system 4
 
    .      |Sub system 1| Sub system 2|Sub system 3|
 ----------|------------|-------------|------------|
-Energy interaction| ||||
-Data interaction| ||||            
-Material interaction| ||||            
-Spatial interaction| ||||         
+Energy interaction|0 |0|1
+Data interaction| 0|0|1          
+Material interaction|0 |0|0            
+Spatial interaction| 0|0|0
+
+Explanation--After the sensing,sorting and storing of the object ,last subsystem refers to the deactivation of system.Thus subsystem 4 and subsystem 3 have energy and data interaction .       
