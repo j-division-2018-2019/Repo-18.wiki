@@ -67,8 +67,9 @@ Design consists of the following features:-
 4.Display the count mobile screen used.
 
 5.Servo toy motor is used .
+![img_20190227_140311](https://user-images.githubusercontent.com/47107871/53476849-5f9c5900-3a99-11e9-9d33-76f9a64ccb16.jpg)
 
-![img_20190219_075702__01](https://user-images.githubusercontent.com/47107871/52986588-0d669280-341e-11e9-9300-cab35021b8be.jpg)
+
 
 
 # CONCEPT DESIGN 2
@@ -82,7 +83,7 @@ Design consists of the following features:-
 
 4.Stepper motor is used.
 
-![img-20190219-wa0001](https://user-images.githubusercontent.com/47107871/52986609-1fe0cc00-341e-11e9-95df-7ae68e9c4071.jpg)
+![img_20190227_140337](https://user-images.githubusercontent.com/47107871/53476852-62974980-3a99-11e9-8acc-81071626c42e.jpg)
 
 # CONCEPT DESIGN 3
 Design consists of the following features:-
@@ -97,7 +98,27 @@ Design consists of the following features:-
 
 5.Dc motor is used in gear mechanism.
 
-![img_20190219_080000__01](https://user-images.githubusercontent.com/47107871/52986595-16effa80-341e-11e9-899f-4cdb6e1a5745.jpg)
+![img_20190227_140344](https://user-images.githubusercontent.com/47107871/53476853-63c87680-3a99-11e9-9d43-4b953511d507.jpg)
+
+
+
+# CONCEPT DESIGN 4
+Design consists of the following features:-
+1.
+2.
+
+3.
+
+5.
+
+![img_20190227_140350](https://user-images.githubusercontent.com/47107871/53476855-64610d00-3a99-11e9-83d0-1a1c51cd2bde.jpg)
+
+
+
+
+
+
+
 
 
 
