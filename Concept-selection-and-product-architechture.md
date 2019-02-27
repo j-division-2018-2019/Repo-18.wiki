@@ -63,8 +63,8 @@ Design table|Objective|Score given|Justification
 ### Identified sub systems list 
 sl.no|sub system name
 -----|---------------
-1|Activation/input
-2|Taking candies for Sensing/Sorting
+1|
+2|
 3|storing
 4|Deactivation
 
