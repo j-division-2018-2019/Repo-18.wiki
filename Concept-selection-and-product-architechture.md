@@ -70,12 +70,47 @@ sl.no|sub system name|
 
 
 ### Interaction details
+Material Interactions: Solids, Liquids and Gases that flow from one sub system to next.
+
+Energy Interactions: Energies that must be transmitted or shielded between sub systems.
+
+Data Interactions: Signals (tactile, acoustic, electrical, visual, etc.) that must be processed
+from one sub system to the next.
+
+Spatial Interactions: Geometrical dimensions, degrees of freedom, tolerances and
+constraints that must be maintained between the sub systems.
 
 ## Sub system 1
 
-          |Sub system 2| Sub system 3|Sub system 4|
+   .      |Sub system 2| Sub system 3|Sub system 4|
 ----------|------------|-------------|------------|
-Energy interaction| 2|2|2|2|
-Data interaction| 1|1|1|1|            
-Material interaction| 3|3|3|3|            
-Spatial interaction| 4|4|4|4|            
+Energy interaction| ||||
+Data interaction| ||||            
+Material interaction| ||||            
+Spatial interaction| ||||     
+## Sub system 2
+
+   .      |Sub system 1| Sub system 3|Sub system 4|
+----------|------------|-------------|------------|
+Energy interaction| ||||
+Data interaction| ||||            
+Material interaction| ||||            
+Spatial interaction| ||||  
+
+## Sub system 3
+
+   .      |Sub system 1| Sub system 2|Sub system 4|
+----------|------------|-------------|------------|
+Energy interaction| ||||
+Data interaction| ||||            
+Material interaction| ||||            
+Spatial interaction| ||||  
+
+## Sub system 4
+
+   .      |Sub system 1| Sub system 2|Sub system 3|
+----------|------------|-------------|------------|
+Energy interaction| ||||
+Data interaction| ||||            
+Material interaction| ||||            
+Spatial interaction| ||||         
