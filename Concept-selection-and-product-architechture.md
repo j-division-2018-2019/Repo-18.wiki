@@ -57,7 +57,7 @@ Design table|Objective|Score given|Justification
 
 ### Glass box
 
-![capture25](https://user-images.githubusercontent.com/47107871/53484566-20c2cf00-3aaa-11e9-8b30-a57418266546.PNG)
+![capture26](https://user-images.githubusercontent.com/47107871/53494992-05b18880-3ac5-11e9-8362-fc5590290835.PNG)
 
 
 ### Identified sub systems list 
