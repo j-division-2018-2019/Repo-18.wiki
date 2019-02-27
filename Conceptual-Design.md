@@ -60,13 +60,12 @@ Design consists of the following features:-
 
 1.Actuation process can be achieved by using switch.
 
-2.movement is based on sliding mechanism.
+2.movement is based on conveyer.
 
 3.Sensing using TCS3200 color sensor.
 
-4.Display the count mobile screen used.
+4.Servo toy motor is used .
 
-5.Servo toy motor is used .
 ![img_20190227_140311](https://user-images.githubusercontent.com/47107871/53476849-5f9c5900-3a99-11e9-9d33-76f9a64ccb16.jpg)
 
 
@@ -77,11 +76,11 @@ Design consists of the following features:-
 
 1.Actuation process can be achieved by using Bluetooth.
 
-2.Base movement is on Rotating base mechanism.
+2.movement is based on conveyer.
 
 3.Sensing using TCS3400 Color sensor.
 
-4.Stepper motor is used.
+4.Stepper motor/servo motor is used.
 
 ![img_20190227_140337](https://user-images.githubusercontent.com/47107871/53476852-62974980-3a99-11e9-8acc-81071626c42e.jpg)
 
@@ -90,13 +89,11 @@ Design consists of the following features:-
 
 1.Actuation process can be achieved by using Remote.
 
-2.Rotating of Arm and base movement mechanism.
+2.movement is based on conveyer.
 
 3.Sensing using TCS34725 Color sensor.
 
-4.Display the count Vaccum fluorescent screen.
-
-5.Dc motor is used in gear mechanism.
+4.Dc motor/servo motor is used in it.
 
 ![img_20190227_140344](https://user-images.githubusercontent.com/47107871/53476853-63c87680-3a99-11e9-9d43-4b953511d507.jpg)
 
@@ -104,12 +101,13 @@ Design consists of the following features:-
 
 # CONCEPT DESIGN 4
 Design consists of the following features:-
-1.
-2.
+1.Actuation process can be achieved by using switch.
 
-3.
+2.movement is based on conveyer.
 
-5.
+3.Sensing using TCS3200 color sensor.
+
+4.Servo toy/stepper motor is used .
 
 ![img_20190227_140350](https://user-images.githubusercontent.com/47107871/53476855-64610d00-3a99-11e9-83d0-1a1c51cd2bde.jpg)
 
