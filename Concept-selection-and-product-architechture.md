@@ -62,6 +62,7 @@ Design table|Objective|Score given|Justification
 
 ### Identified sub systems list 
 sl.no|sub system name|
+-----|---------------|
 1|Activation|
 2|Sorting and storing|
 3|Taking candies for Sensing|
@@ -72,9 +73,9 @@ sl.no|sub system name|
 
 ## Sub system 1
 
-                  |Sub system 2| Sub system 3|Sub system 4|
-Energy interaction|            |             |            |
-Data interaction|              |             |            |
-Material interaction|              |             |            |
-Spatial interaction|              |             |            |
-
+          |Sub system 2| Sub system 3|Sub system 4|
+----------|------------|-------------|------------|
+Energy interaction| 2|2|2|2|
+Data interaction| 1|1|1|1|            
+Material interaction| 3|3|3|3|            
+Spatial interaction| 4|4|4|4|            
