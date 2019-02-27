@@ -39,7 +39,8 @@ Switch off|.
 ![screenshot 17](https://user-images.githubusercontent.com/47085215/52911815-172db000-32cf-11e9-90bc-68eec3ffddc3.png)
 
 ## GLASS BOX REPRESENTATION
-![capture2](https://user-images.githubusercontent.com/47107871/52958165-84b60b00-33b9-11e9-8045-f1387b44616f.PNG)
+![capture5](https://user-images.githubusercontent.com/47107871/53477738-5ca26800-3a9b-11e9-8c30-544e0c043d17.PNG)
+
 
 ## FUNCTION TREE
 ![capture2](https://user-images.githubusercontent.com/47111023/52988214-57eb0d80-3424-11e9-9dac-19aff4d68ae6.PNG)
