@@ -60,5 +60,13 @@ Design table|Objective|Score given|Justification
 ![capture5](https://user-images.githubusercontent.com/47107871/53477738-5ca26800-3a9b-11e9-8c30-544e0c043d17.PNG)
 
 
+### Identified sub systems list 
+sl.no|sub system name|
+1|Activation|
+2|Sorting and storing|
+3|Taking candies for Sensing|
+4|Deactivation|
 
+
+### Interaction details
 
