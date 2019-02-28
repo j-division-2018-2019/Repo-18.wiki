@@ -39,21 +39,21 @@ Design table|Objective|Score given|Justification
 .|Accuracy|0|datum
 .|Appearance|0|datum
 .|Portability|0|datum
-2|Hygienic|18|Design is Covered from up so and pipe is used so less contact with surrounding air
-.|Rugged|8|Design is properly packed with nuts and bolts and it is easy to handle
-.|Accuracy|14|There are more than on chances for proper Sensing.More accurate than other design
-.|Appearance|12|Design is tidy and has observable working environment for the user 
+2|Hygienic|18|Design is Covered from the top and a pipe is used so that there is less air contact with the candies
+.|Rugged|8|Design is properly fixed with nuts and bolts and it is easy to handle
+.|Accuracy|14|There are more  chances for proper Sensing and More accurate than other design
+.|Appearance|12|Design looks tidy and has a attractive working environment for the user .
 .|Portability|0|
-3|Hygienic|9|Design is not so covering of objet from surrounding dust and hence less hygienic than design 1
-.|Rugged|0|Design is difficult to handle as compared to design 2
+3|Hygienic|9|Design doesn't cover the objet from surrounding dust and hence less hygienic than design 1
+.|Rugged|0|Design is difficult to handle as compared to design 2.
+.|Accuracy|7|There are more chances for proper sensing but less accuracy than design 2.
+.|Appearance|0|Design has more complexity and is untidy as compared to design 2.
+.|Portability|-10|It is very difficult to maintain this design. 
+4|Hygienic|18|Design is Covered from top so and a pipe is used so that there is less air contact with the candies.
+.|Rugged|8|Design is properly fixed with nuts and bolts and it is easy to handle.
 .|Accuracy|7|There are more chances for proper sensing but less accurate than design 2
-.|Appearance|0|Design has complex and untidy environment
-.|Portability|-10|It is very difficult to carry this design 
-4|Hygienic|18|Design is Covered from up so and pipe is used so less contact with surrounding air
-.|Rugged|8|Design is properly packed with nuts and bolts and it is easy to handle
-.|Accuracy|7|There are more chances for proper sensing but less accurate than design 2
-.|Appearance|6|Design is tidy and has observable working environment for the user 
-.|Portability|-5|It is very difficult to carry this design
+.|Appearance|6|Design looks tidy and has a attractive working environment for the user.
+.|Portability|-5|It is very difficult to manage this design.
 
 ### Glass box
 
