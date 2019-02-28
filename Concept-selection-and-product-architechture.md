@@ -63,10 +63,9 @@ Design table|Objective|Score given|Justification
 ### Identified sub systems list 
 sl.no|sub system name
 -----|---------------
-1|
-2|
-3|storing
-4|Deactivation
+1|Loading and sorting
+2|Object movement
+3|segregate and sorting
 
 
 ### Interaction details
@@ -82,44 +81,34 @@ constraints that must be maintained between the sub systems.
 
 ## Sub system 1
 
-   .      |Sub system 2| Sub system 3|Sub system 4|
-----------|------------|-------------|------------|
-Energy interaction|1 |0|0
-Data interaction|1 |0|0          
-Material interaction|1 |0|0            
-Spatial interaction| 1|0|0  
+   .      |Sub system 2| Sub system 3
+----------|------------|-------------
+Energy interaction|1 |0
+Data interaction|1 |0          
+Material interaction|1 |0            
+Spatial interaction| 1|0  
 
-Explanation-The purpose of the subsystem one is to activate the machine and input of object and after that taking for sensing to subsystem 2,Thus there is material,energy,data and spatial interaction between subsystem 1 and 2.
+Explanation--Subsystem 1 includes loading and sorting of object that has to be sorted .There is energy,data,material and spatial interaction between subsystem 1 and 2 because after loading and storing ,object will be moved to conveyor belt. 
    
 ## Sub system 2
 
-   .      |Sub system 1| Sub system 3|Sub system 4|
-----------|------------|-------------|------------|
-Energy interaction| 1|1|0
-Data interaction| 1|0|0          
-Material interaction| 1|1|0            
-Spatial interaction| 1|1|0  
+   .      |Sub system 1| Sub system 3
+----------|------------|-------------
+Energy interaction| 1|1
+Data interaction| 1|0          
+Material interaction| 1|1            
+Spatial interaction| 1|1  
 
-Explanation--After sensing the object for subsystem 2 will be passed to subsystem 3 for storing , thus there will be a energy and material interaction between subsystem 2 and 3.
+Explanation--After the object is loaded and stored,it will be moved to conveyor belt for sorting and segregation.Thus there is a energy,material and spatial interaction between subsystem 2 and 3 because the object from conveyor belt will go further for segregation and sorting.
 ## Sub system 3
 
-   .      |Sub system 1| Sub system 2|Sub system 4|
-----------|------------|-------------|------------|
-Energy interaction| 0|1|1
-Data interaction| 0|0|1            
-Material interaction|0|1|0            
-Spatial interaction| 0|1|0
+   .      |Sub system 1| Sub system 2
+----------|------------|-------------
+Energy interaction| 0|1
+Data interaction| 0|0            
+Material interaction|0|1            
+Spatial interaction| 0|1
 
-Explanation--Subsystem 3 include storing of the sensed object to its respective compartment,Thus there is a energy interaction between subsystem 2 and 4 and material/Spatial interaction between subsystem 3 and 2.
+Explanation--Subsystem include segregation and sorting of object .There is energy,material and spatial interaction between subsystem 2 and 3 because after object movement through conveyor belt ,it will be sorted and segregated to its respective compartment.
   
-
-## Sub system 4
-
-   .      |Sub system 1| Sub system 2|Sub system 3|
-----------|------------|-------------|------------|
-Energy interaction|0 |0|1
-Data interaction| 0|0|1          
-Material interaction|0 |0|0            
-Spatial interaction| 0|0|0
-
-Explanation--After the sensing,sorting and storing of the object ,last subsystem refers to the deactivation of system.Thus subsystem 4 and subsystem 3 have energy and data interaction .       
+     
