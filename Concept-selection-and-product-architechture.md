@@ -63,9 +63,9 @@ Design table|Objective|Score given|Justification
 ### Identified sub systems list 
 sl.no|sub system name
 -----|---------------
-1|Loading and sorting
+1|Loading and sensing
 2|Object movement
-3|segregate and sorting
+3|Segregate and sorting
 
 
 ### Interaction details
