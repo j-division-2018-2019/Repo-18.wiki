@@ -79,9 +79,9 @@ from one sub system to the next.
 Spatial Interactions: Geometrical dimensions, degrees of freedom, tolerances and
 constraints that must be maintained between the sub systems.
 
-## Sub system 1
+## Loading and sensing
 
-   .      |Sub system 2| Sub system 3
+   .      |Object movement|Segregate and sorting
 ----------|------------|-------------
 Energy interaction|1 |0
 Data interaction|1 |0          
@@ -90,9 +90,9 @@ Spatial interaction| 1|0
 
 Explanation--Subsystem 1 includes loading and sorting of object that has to be sorted .There is energy,data,material and spatial interaction between subsystem 1 and 2 because after loading and storing ,object will be moved to conveyor belt. 
    
-## Sub system 2
+## Object movement
 
-   .      |Sub system 1| Sub system 3
+   .      |Loading and sensing| Segregate and sorting
 ----------|------------|-------------
 Energy interaction| 1|1
 Data interaction| 1|0          
@@ -100,9 +100,9 @@ Material interaction| 1|1
 Spatial interaction| 1|1  
 
 Explanation--After the object is loaded and stored,it will be moved to conveyor belt for sorting and segregation.Thus there is a energy,material and spatial interaction between subsystem 2 and 3 because the object from conveyor belt will go further for segregation and sorting.
-## Sub system 3
+## Segregate and sorting
 
-   .      |Sub system 1| Sub system 2
+   .      |Loading and sensing| Object movement
 ----------|------------|-------------
 Energy interaction| 0|1
 Data interaction| 0|0            
