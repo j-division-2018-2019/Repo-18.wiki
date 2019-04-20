@@ -33,11 +33,10 @@ Sl.No.|Part Name|Material with which the part is made up of|Description about pa
 Sl.No.|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if required
 ------|---------|------------------------------------------|----------------------|-----------------|--------------------
 1.|Servo motor|.|Rpm|3|.
-2.|Slider|Acrylic Sheet|cm|3|Cutting
-3.|Hollow Tube|Plastic|cm|3|.
-4.|Container|Plastic|To keep the sorted candles|3|Closed(for hygienic)
-5.|Nut|.|.|24|.
-6.|Bolt|.|.|12|.
+2.|Slider|Acrylic Sheet|To slide the candy in its container|3|Cutting
+3.|Container|Plastic|To keep the sorted candles|3|Closed(for hygienic)
+4.|Nut|.|.|24|.
+5.|Bolt|.|.|12|.
  
 ## FlowCharts
 
