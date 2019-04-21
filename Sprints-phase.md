@@ -23,6 +23,7 @@ Explanation--Subsystem 1 includes loading and sorting of object that has to be s
 ## Program   
 
 ![](https://user-images.githubusercontent.com/47111023/56473710-9769c080-648c-11e9-8e19-002420a55376.PNG)
+![](https://user-images.githubusercontent.com/47111023/56474738-8aa09900-649b-11e9-8c97-c4e59b81ae22.JPG)
 
 ## Subsystem 2
 
@@ -64,6 +65,10 @@ Data interaction|1 |1
 Material interaction|0 |1            
 Spatial interaction| 0|1
 Explanation--AS the sensor will sense the candy color in subsystem 1 and according to the color sorting will take place so there will be a data interaction between subsystem1 and subsystem3.And there will also be material and spatial interaction between subsystem 2 and 3.
+## Program
+![](https://user-images.githubusercontent.com/47111023/56474754-d05d6180-649b-11e9-92fe-1e29a2f144b5.JPG)
+![](https://user-images.githubusercontent.com/47111023/56474764-ff73d300-649b-11e9-9037-9748820794a7.JPG)
+
 
 
 # 3D model of combined subsystems
