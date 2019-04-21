@@ -74,6 +74,16 @@ Functions|Planned inputs for the function|Test procedure for checking function|E
 Loading|Manual input are candies and Data input is for servo motor for disc movement|Loading the candies and then running the servo motor program|candies will fall on conveyor belt and servo motor will stop and start again with proper given delay time|candies fell on conveyor belt and servo motor worked accordingly |Pass
 Sensing|Fallen candies under the sensor|Candies will come under the sensor and will be sensed according to their color|Candy color will be data output by sensor|Sensor sensed the candy color and Data is correctly stored|Pass
 
+## Sprint 2
+Functions|Planned inputs for the function|Test procedure for checking function|Expected output|Actual output|Pass/Fail
+---------|-------------------------------|------------------------------------|---------------|-------------|-----------
+ Candy movement|Sensed candy|DC motor will control the conveyor and candy will moved furthur|Candy should reach to its respective servo motorand DC motor should stop for a given time moment near the servo|Candy reached the servo motor and DC motor stopped for a given time|PASS
+
+## Sprint 3
+Functions|Planned inputs for the function|Test procedure for checking function|Expected output|Actual output|Pass/Fail
+---------|-------------------------------|------------------------------------|---------------|-------------|-----------
+Sorting|Sensor Data for the working of correct servo motor|Candy will reach its servo motor and servo will push the candy in its compartment|Sensor will come to its original angle and candy will be slided to its compartment|Candy pushed in it compartment and servo came back to its original place|Pass
+
 
  
 
