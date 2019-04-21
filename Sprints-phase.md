@@ -66,6 +66,15 @@ Explanation--AS the sensor will sense the candy color in subsystem 1 and accordi
 # 3D model of combined subsystems
 ![](https://user-images.githubusercontent.com/47111023/56474313-f97af380-6495-11e9-9179-20af12f22179.jpeg)
 
+---------------------------------------------------------------------------------------------------------------
+# Funtionality testing plan
+## Sprint 1
+Functions|Planned inputs for the function|Test procedure for checking function|Expected output|Actual output|Pass/Fail
+---------|-------------------------------|------------------------------------|---------------|-------------|-----------
+Loading|Manual input are candies and Data input is for servo motor for disc movement|Loading the candies and then running the servo motor program|candies will fall on conveyor belt and servo motor will stop and start again with proper given delay time|candies fell on conveyor belt and servo motor worked accordingly |Pass
+Sensing|Fallen candies under the sensor|Candies will come under the sensor and will be sensed according to their color|Candy color will be data output by sensor|Sensor sensed the candy color and Data is correctly stored|Pass
+
+
  
 
 
