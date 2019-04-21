@@ -84,31 +84,14 @@ constraints that must be maintained between the sub systems.
    .      |Object movement|Segregate and sorting
 ----------|------------|-------------
 Energy interaction|1 |0
-Data interaction|1 |0          
-Material interaction|1 |0            
+Data interaction|1 |1          
+Material interaction|1 |1            
 Spatial interaction| 1|0  
 
-Explanation--Subsystem 1 includes loading and sorting of object that has to be sorted .There is energy,data,material and spatial interaction between subsystem 1 and 2 because after loading and storing ,object will be moved to conveyor belt. 
+Explanation--Subsystem 1 includes loading and sorting of object that has to be sorted .There is energy,data,material and spatial interaction between subsystem 1 and 2 because after loading and storing ,object will be moved to conveyor belt. There is data interaction between subsystem 1 and 3 because the servo motor will move according to the color sensed by the sensor in subsystem 1.
+ ## Program
+https://github.com/j-division-2018-2019/Repo-18/issues/1#issue-435532466
+
+
+
    
-## Object movement
-
-   .      |Loading and sensing| Segregate and sorting
-----------|------------|-------------
-Energy interaction| 1|1
-Data interaction| 1|0          
-Material interaction| 1|1            
-Spatial interaction| 1|1  
-
-Explanation--After the object is loaded and stored,it will be moved to conveyor belt for sorting and segregation.Thus there is a energy,material and spatial interaction between subsystem 2 and 3 because the object from conveyor belt will go further for segregation and sorting.
-## Segregate and sorting
-
-   .      |Loading and sensing| Object movement
-----------|------------|-------------
-Energy interaction| 0|1
-Data interaction| 0|0            
-Material interaction|0|1            
-Spatial interaction| 0|1
-
-Explanation--Subsystem include segregation and sorting of object .There is energy,material and spatial interaction between subsystem 2 and 3 because after object movement through conveyor belt ,it will be sorted and segregated to its respective compartment.
-  
-     
