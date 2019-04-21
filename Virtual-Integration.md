@@ -21,4 +21,13 @@ Sl.No.|Part name|Material with which the part made up of|Description about part|
 16.|Nut|.|.|24|.
 17.|Bolt|.|.|12|.
 
+# Flowchart for entire system
+![](https://user-images.githubusercontent.com/47111023/56474965-2b448800-649f-11e9-8df1-076ca040f051.png)
+
+# Circuit diagram for entire system
+![](https://user-images.githubusercontent.com/47111023/56474976-6d6dc980-649f-11e9-840f-38604c0d6752.jpeg)
+
+# Image of assembly of entire system
+
+![](https://user-images.githubusercontent.com/47111023/56475012-fdac0e80-649f-11e9-9ec4-44f9b7788c28.jpeg)
 
