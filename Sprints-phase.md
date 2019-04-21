@@ -1,0 +1,78 @@
+# Subsystem 1
+## Loading and sensing
+-------------------------------------------------------------------------------------
+### Fabrication plan
+Part|Custom made or hand Crafted part|Type of material Fabrication Process needed|FabricationProcess needed|Approx. time 
+----|---------|------------|--------|---------
+1.|‘U’ Shaped part for holding colour sensor And funnel.|Acrylic Sheet|Cutting and bending into ‘U’ shape.|2 hrs.
+2.|Bulk to single input.|Acrylic Sheet|Circular cutting  and making holes of candy size.|1 day.
+
+-------------------------------------------------------------------------------------
+## Interaction aspect 
+### Loading and sensing
+
+   .      |Object movement|Segregate and sorting
+----------|------------|-------------
+Energy interaction|1 |0
+Data interaction|1 |1         
+Material interaction|1 |0            
+Spatial interaction| 1|0  
+
+Explanation--Subsystem 1 includes loading and sorting of object that has to be sorted .There is energy,data,material and spatial interaction between subsystem 1 and 2 because after loading and storing ,object will be moved to conveyor belt.
+ 
+## Program   
+
+![](https://user-images.githubusercontent.com/47111023/56473710-9769c080-648c-11e9-8e19-002420a55376.PNG)
+
+## Subsystem 2
+
+## Object movement
+--------------------------------------------------
+### Fabrication Plan
+Part|Custom made or hand Crafted part|Type of material Fabrication Process needed|FabricationProcess needed|Approx. time 
+----|---------|------------|--------|---------
+1.|Body of conveyer belt.|Aluminium sheet.|Cutting in proper shape with accurate dimensions and making holes.|1 day.
+
+-------------------------------------------------------
+
+## Interaction details
+### Object movement
+   .      |Loading and sensing|Segregate and sorting
+----------|------------|-------------
+Energy interaction|1 |0
+Data interaction|1 |1         
+Material interaction|1 |1            
+Spatial interaction| 1|1
+Explaination--Subsystem 2 includes the movement of candies,So it will be having material interaction with both subsystem 1 and 3.There will be also data interaction between subsystem 2 and subsystem 1 and 3.
+
+
+## Subsystem 3
+## Segregate and sorting 
+### Fabrication plan
+Part|Custom made or hand Crafted part|Type of material Fabrication Process needed|FabricationProcess needed|Approx. time 
+----|---------|------------|--------|---------
+1.|Storing Unit.|Foam sheet.|Making cuboidal shapes .|2 hrs
+
+## Interaction details
+### segregate and sorting
+   .      |Loading and sensing|Object movement
+----------|------------|-------------
+Energy interaction|0 |0
+Data interaction|1 |1         
+Material interaction|0 |1            
+Spatial interaction| 0|1
+Explanation--AS the sensor will sense the candy color in subsystem 1 and according to the color sorting will take place so there will be a data interaction between subsystem1 and subsystem3.And there will also be material and spatial interaction between subsystem 2 and 3.
+
+# 3D model of combined subsystems
+
+ 
+
+
+
+
+
+
+
+ 
+ 
+
