@@ -46,8 +46,7 @@ Spatial interaction| 1|1
 Explaination--Subsystem 2 includes the movement of candies,So it will be having material interaction with both subsystem 1 and 3.There will be also data interaction between subsystem 2 and subsystem 1 and 3.
 
 ### Program
-
-
+![](https://user-images.githubusercontent.com/47111023/56474690-ba9b6c80-649a-11e9-8583-4c8555f52029.JPG)
 
 ## Subsystem 3
 ## Segregate and sorting 
@@ -65,6 +64,7 @@ Data interaction|1 |1
 Material interaction|0 |1            
 Spatial interaction| 0|1
 Explanation--AS the sensor will sense the candy color in subsystem 1 and according to the color sorting will take place so there will be a data interaction between subsystem1 and subsystem3.And there will also be material and spatial interaction between subsystem 2 and 3.
+
 
 # 3D model of combined subsystems
 ![](https://user-images.githubusercontent.com/47111023/56474313-f97af380-6495-11e9-9179-20af12f22179.jpeg)
