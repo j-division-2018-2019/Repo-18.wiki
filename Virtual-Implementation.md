@@ -41,15 +41,18 @@ Sl.No.|Part Name|Material with which the part is made up of|Description about pa
 ## FlowCharts
 
 ### 1.Subsystem 1
+![](https://user-images.githubusercontent.com/47111023/56474830-0c44f680-649d-11e9-9d2d-0e0150c4ec8f.png)
 
 ### 2.Subsystem 2 and 3
 
-## 3D MODELS
-### 1. Subsystem 1
+![](https://user-images.githubusercontent.com/47111023/56474837-30a0d300-649d-11e9-8c6e-633e7c7fc3c6.png)
 
-### 2. Subsystem 2 
 
-### 3. Subsystem 3
+## Circuit Diagram 
+ 
+
+### 1. Subsystem 3
+![](https://user-images.githubusercontent.com/47111023/56474922-78742a00-649e-11e9-9214-4c6c6796a5d2.jpeg)
 
 
 
