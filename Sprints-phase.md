@@ -64,6 +64,7 @@ Spatial interaction| 0|1
 Explanation--AS the sensor will sense the candy color in subsystem 1 and according to the color sorting will take place so there will be a data interaction between subsystem1 and subsystem3.And there will also be material and spatial interaction between subsystem 2 and 3.
 
 # 3D model of combined subsystems
+![](https://user-images.githubusercontent.com/47111023/56474313-f97af380-6495-11e9-9179-20af12f22179.jpeg)
 
  
 
