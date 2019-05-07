@@ -72,7 +72,7 @@ Explanation--AS the sensor will sense the candy color in subsystem 1 and accordi
 
 
 # 3D model of combined subsystems
-![](https://user-images.githubusercontent.com/47111023/56474313-f97af380-6495-11e9-9179-20af12f22179.jpeg)
+![](https://user-images.githubusercontent.com/47111023/57294507-81433d80-70e5-11e9-8e83-a25a29b5851a.jpeg)
 
 ---------------------------------------------------------------------------------------------------------------
 # Funtionality testing plan
