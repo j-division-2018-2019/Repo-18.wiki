@@ -29,5 +29,7 @@ Sl.No.|Part name|Material with which the part made up of|Description about part|
 
 # Image of assembly of entire system
 
-![](https://user-images.githubusercontent.com/47111023/56475012-fdac0e80-649f-11e9-9ec4-44f9b7788c28.jpeg)
+![](https://user-images.githubusercontent.com/47111023/57294507-81433d80-70e5-11e9-8e83-a25a29b5851a.jpeg)
+![](https://user-images.githubusercontent.com/47111023/57294509-843e2e00-70e5-11e9-9e26-18aa347c62ad.jpeg)
+![](https://user-images.githubusercontent.com/47111023/57294510-86a08800-70e5-11e9-89d1-6dac031a6788.jpeg)
 
