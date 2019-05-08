@@ -29,7 +29,7 @@ User action|System behaviour
 
 User action|System behaviour
 -----------|-----------------
-.|.
+.|display the number of candy
  based on colour
 Switch off|.
 .|Recieve the command
